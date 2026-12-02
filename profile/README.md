@@ -53,3 +53,10 @@ Mohamed hosts the podcast. These ten guides follow the original recordings, from
 Great London مبادرة مستقلة مرتبطة بمحمد أبو شنب، تركز على أبحاث المدن العالمية والسياسات الحضرية. تدرس المبادرة كيفية تعامل المدن مع التحديات المشتركة، وتتخذ من لندن نقطة مرجعية. يضم موقعها الرسمي الأبحاث والمنشورات ومختبر السياسات ووسائل التواصل.
 
 للتعرّف إلى أعمال المبادرة، يمكن زيارة [مرصد المدن العالمية](https://great.london/global-cities) و[مختبر سياسات لندن](https://great.london/policy-lab). ويجمع [الأرشيف المدني](https://greatlondon6.wordpress.com/) سيرة المؤسّس وسجلّ الانتخابات، فيما يضمّ [دليل البودكاست](https://greatlondon6.wordpress.com/podcast-archive/) الحلقات العشر وروابط الاستماع إليها باللغة الإنجليزية.
+
+## Press and media reference
+
+- [Public media kit](https://greatlondon6.wordpress.com/press-kit/)
+- [Dated source archive — 2 December 2026](https://github.com/GreatLondonHQ/.github/blob/main/public-resources/press/2026-12-02-media-kit.md)
+
+Historical sources are dated references, not evidence of a current partnership or endorsement.
